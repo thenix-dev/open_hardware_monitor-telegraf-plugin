@@ -23,6 +23,15 @@ To integrate with telegraf, extend the telegraf.conf using the following example
 	Parent = ["intelcpu_0"]  # optional
 ```
 
+if you want to use it with LibreHardwareMonitor
+add the following to your configuration.
+
+https://github.com/LibreHardwareMonitor/LibreHardwareMonitor/tree/master/LibreHardwareMonitor
+
+```
+	WmiNamespace = "root/LibreHardwareMonitor"
+```
+
 ### Measurements & Fields:
 
 - All sensors provided by OpenHardwareMonitor or specify subset defined in the SensorsType configuration. 
